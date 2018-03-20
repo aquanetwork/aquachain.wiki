@@ -1,0 +1,51 @@
+### **First Boot**
+
+```
+aquachain.exe account new
+aquachain.exe console
+```
+
+### **Wallet**
+
+To store your aqua, you need an account. 
+
+One can be generated in three ways:
+
+* `aquachain.exe account new`
+* [aquapaper.exe](https://github.com/aquanetwork/aquachain/releases/tag/paper-0.0) paper wallet generator
+* inside the experimental [webwallet](https://github.com/aquanetwork/aquachain/releases/tag/paper-0.0) browser app
+
+**Sending coins from the console:**
+
+Before sending coins, you must unlock the account:
+
+`personal.unlockAccount(aqua.accounts[0])`
+
+This command will send 2 AQUA from "account 0" (first account created) to the typed account below:
+```
+aqua.sendTransaction({from: aqua.accounts[0], to: '0x3317e8405e75551ec7eeeb3508650e7b349665ff', value:web3.toWei(2,"aqua")});
+```
+
+Since its a javascript console, you can do something like this:
+
+```
+var destination = '0x3317e8405e75551ec7eeeb3508650e7b349665ff';
+aqua.sendTransaction({from: aqua.accounts[0], to: destination, value:web3.toWei(2,"aqua")});
+```
+
+Default gas price is 0.1 gwei, if you want to specify a higher gas price you can add it to the tx:
+
+```
+var tx = {from: aqua.accounts[0], to: destination, gasPrice: web3.toWei(20, "gwei"), value:web3.toWei(2,"aqua")};
+aqua.sendTransaction(tx);
+```
+
+### **Mining**
+
+See [Mining](Mining)
+
+### **Halp**
+
+[Telegram](https://t.me/AquaCrypto)
+
+[Discord](https://discordapp.com/invite/J7jBhZf)
