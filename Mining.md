@@ -1,3 +1,18 @@
+## Pool mining:
+
+Create a new account with `aquachain.exe account new`
+
+AMD cards:
+
+`ethminer.exe -F http://aquachain-1.aquanetwork.co:19998/<address>/<worker> -G --farm-recheck 200`
+
+Nvidia cards:
+
+`ethminer.exe -F http://aquachain-1.aquanetwork.co:19998/<address>/<worker> -U --farm-recheck 200`
+
+
+## Solo mining:
+
 Be sure to **wait and sync before mining**.  It doesn't take long.
 
 Also be sure to **have peers** and check a block explorer to see the current block number and hash.
