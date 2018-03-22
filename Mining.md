@@ -1,6 +1,14 @@
+## GPU Mining software
+
+[ethminer 0.11](https://github.com/ethereum-mining/ethminer/releases/tag/v0.11.0)
+
+[ethminer 0.13](https://github.com/ethereum-mining/ethminer/releases/tag/v0.13.0)
+
 ## Pool mining:
 
 Create a new account with `aquachain.exe account new`
+
+[aerthpool](http://aquachain-1.aquanetwork.co)
 
 AMD cards:
 
