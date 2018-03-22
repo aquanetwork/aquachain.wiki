@@ -5,6 +5,10 @@ aquachain.exe account new
 aquachain.exe console
 ```
 
+Inside the console, you see the **AQUA>** prompt.
+
+You can list accounts with `aqua.accounts`
+
 ### **Wallet**
 
 To store your aqua, you need an account. 
