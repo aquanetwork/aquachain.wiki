@@ -1,1 +1,1 @@
-Welcome to the aquachain wiki!
+Use the sidebar or click [Here](https://github.com/aquanetwork/aquachain/wiki/Basics)
