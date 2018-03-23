@@ -1,3 +1,23 @@
+## Aquachain
+
+### What is Aquachain?
+
+Aquachain is a distributed computing platform based on proof of work chain technology.
+
+Symbol: Ⱥ or AQUA
+
+Difficulty: 240 seconds (4 minutes)
+
+Algorithm: ethash (for now)
+
+
+
+## User Manual
+
+This wiki is able to be edited by anyone.
+
+You are invited to collaborate to improve this documentation.
+
 ### **First Boot**
 
 ```
