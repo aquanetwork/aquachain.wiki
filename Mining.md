@@ -6,9 +6,11 @@
 
 ## Pool mining:
 
-Create a new account with `aquachain.exe account new`
+Create a new account with `aquachain.exe account new`. 
 
-[aerthpool](http://aquachain-1.aquanetwork.co)
+Please consider running a [full node](FullNode) while you mine! It helps everyone stay synced and creates network strength!
+
+### Command for mining
 
 AMD cards:
 
@@ -18,6 +20,11 @@ Nvidia cards:
 
 `ethminer.exe -F http://aquachain-1.aquanetwork.co:19998/<address>/<worker> -U --farm-recheck 200`
 
+### Pools:
+
+aerthpool: aquachain-1.aquanetwork.co 
+
+Proto's pool: pool.aquachain.net
 
 ## Solo mining:
 
