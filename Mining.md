@@ -8,7 +8,7 @@
 
 Create a new account with `aquachain.exe account new`. 
 
-Please consider running a [full node](FullNode) while you mine! It helps everyone stay synced and creates network strength!
+Please consider running a [full node](Full Node) while you mine! It helps everyone stay synced and creates network strength!
 
 ### Command for mining
 
