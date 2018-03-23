@@ -1,4 +1,4 @@
-Allow **UPNP** in your router settings (go to 192.168.1.1 and log in and _enable_ and _apply changes_)
+Allow **UPNP** in your router settings, _enable_ and _apply changes_ (go to 192.168.1.1 and log in)
 
 Then, run the _aquachain_ command. Adjust the maxpeers to any number (over 50!)
 
