@@ -41,6 +41,8 @@ One can be generated in three ways:
 
 **Sending coins from the console:**
 
+Check balance with `aqua.balance(aqua.coinbase)`
+
 Before sending coins, you must unlock the account:
 
 `personal.unlockAccount(aqua.accounts[0])`
