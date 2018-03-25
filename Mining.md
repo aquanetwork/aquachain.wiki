@@ -46,7 +46,7 @@ miner.setAquabase('0x3317e8405e75551ec7eeeb3508650e7b349665ff')
 
 ```
 
-start aquachain-gpu.exe -aquabase '0x3317e8405e75551ec7eeeb3508650e7b349665ff' -rpc -rpcvhosts='*' -rpcapi="aqua,eth" console
+start aquachain-gpu.exe -aquabase '0x3317e8405e75551ec7eeeb3508650e7b349665ff' -rpc console
 timeout /t 30
 start ethminer.exe -v 8 -F http://127.0.0.1:8543
 
