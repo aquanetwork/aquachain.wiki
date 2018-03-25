@@ -20,6 +20,8 @@ You are invited to collaborate to improve this documentation.
 
 ### **First Boot**
 
+Don't just double click the `exe`, drag and drop into a command prompt, add arguments:
+
 ```
 aquachain.exe account new
 aquachain.exe console
