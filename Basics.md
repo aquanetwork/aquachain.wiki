@@ -66,6 +66,32 @@ var tx = {from: aqua.accounts[0], to: destination, gasPrice: web3.toWei(20, "gwe
 aqua.sendTransaction(tx);
 ```
 
+### Useful Commands 
+
+Press tab twice to autocomplete
+
+```
+admin.nodeInfo.enode
+net.listening
+net.peerCount
+admin.peers
+aqua.coinbase
+aqua.getBalance(aqua.coinbase)
+personal
+aqua.accounts
+miner.setAquabase(web3.aqua.accounts[0])
+miner.setAquabase(“0x0000000000000000000000000000000000000000”)
+miner.start()
+miner.stop()
+miner.hashrate
+aqua.getBlock(0)
+aqua.getBlock(“latest”)
+aqua.blockNumber 
+web3.aqua.getBlock(BLOCK_NUMBER).hash
+aqua.syncing
+debug.verbosity(6) // highest logging level, 3 is default
+```
+
 ### **Mining**
 
 See [Mining](Mining)
