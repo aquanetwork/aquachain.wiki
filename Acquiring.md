@@ -1,4 +1,4 @@
-Aquachain is powered by fuel, called Aqua. It is created by inserting a new block onto the blockchain in a process known as "mining". The reward for mining a block is 1 Aqua. The difficulty is adjusted every block in order to average a four minute interval between blocks.
+[Aquachain](Basics) is powered by fuel, called Aqua. It is created by inserting a new block onto the blockchain in a process known as "mining". The reward for mining a block is 1 Aqua. The difficulty is adjusted every block in order to average a four minute interval between blocks.
 
 Besides mining, here are some ways to acquire Aqua:
 
