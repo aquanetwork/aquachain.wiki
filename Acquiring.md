@@ -10,5 +10,5 @@ In the future:
 
   * Faucet
   * Website plugins (with Metamask)
-  * Decentralized Exchange
-  * Centralized Exchange
+  * Decentralized Exchanges
+  * Centralized Exchanges
