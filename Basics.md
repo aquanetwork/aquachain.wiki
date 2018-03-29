@@ -10,7 +10,13 @@ Symbol: Ⱥ or AQUA
 
 Difficulty: 240 seconds (4 minutes)
 
-Algorithm: ethash (for now...)
+Hashing Algorithm: ethash (for now...)
+
+Difficulty Readjust: Every block
+
+Coin reward: 1
+
+Max Supply: ~42mil
 
 ## User Manual
 
