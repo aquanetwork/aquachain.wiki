@@ -4,7 +4,7 @@
 
 Aquachain is a distributed computing platform based on proof of work chain technology. Its not a company, and there was no ICO, no pre-mine, no dev fund, no pre-sale, etc.
 
-Aquachain is the blockchain, [_AQUA_](Acquiring) is the fuel. You need _AQUA_ to create and interact with contracts, and to send transactions (as a tx fee).
+Aquachain is the blockchain, [_AQUA_](Acquiring) is the fuel. You need _AQUA_ to create and interact with contracts, store data, and to send transactions (as a tx fee).
 
 Symbol: Ⱥ or AQUA
 
