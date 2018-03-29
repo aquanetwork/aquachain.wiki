@@ -44,8 +44,8 @@ To store your aqua, you need an account.
 One can be generated in three ways:
 
 * `aquachain.exe account new`
-* [aquapaper.exe](https://github.com/aquanetwork/aquachain/releases/tag/paper-0.0) paper wallet generator
-* inside the experimental [webwallet](https://github.com/aquanetwork/aquachain/releases/tag/paper-0.0) browser app
+* [aquapaper.exe](https://github.com/aquanetwork/aquachain/releases/tag/paper-0.0) paper wallet generator (now built-in! use `aquachain.exe paper`)
+* inside the experimental [webwallet](https://github.com/aquanetwork/aquachain/releases/tag/paper-0.0) browser app (now built-in! use `aquachain.exe wallet`) and connect to your local instance
 
 **Sending coins from the console:**
 
