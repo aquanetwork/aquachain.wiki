@@ -2,15 +2,15 @@
 
 ### What is Aquachain?
 
-Aquachain is a distributed computing platform based on proof of work chain technology.
+Aquachain is a distributed computing platform based on proof of work chain technology. Its not a company, and there was no ICO, no pre-mine, no dev fund, no pre-sale, etc.
+
+Aquachain is the blockchain, [_AQUA_](Acquiring) is the fuel. You need _AQUA_ to create and interact with contracts, and to send transactions (as a tx fee).
 
 Symbol: Ⱥ or AQUA
 
 Difficulty: 240 seconds (4 minutes)
 
-Algorithm: ethash (for now)
-
-
+Algorithm: ethash (for now...)
 
 ## User Manual
 
