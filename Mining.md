@@ -24,7 +24,9 @@ Nvidia cards:
 
 aerthpool: aquachain-1.aquanetwork.co 
 
-Proto's pool: pool.aquachain.net
+protopool: pool.aquachain.net
+
+Comining: http://comining.io/
 
 ## Solo mining:
 
