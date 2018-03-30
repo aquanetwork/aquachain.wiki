@@ -22,6 +22,8 @@ Nvidia cards:
 
 ### Pools:
 
+These are the currently known pools, add to this list if one is discovered!
+
 aerthpool: http://aquachain-1.aquanetwork.co
 
 protopool: http://pool.aquachain.net
