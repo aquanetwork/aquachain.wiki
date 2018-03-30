@@ -22,9 +22,9 @@ Nvidia cards:
 
 ### Pools:
 
-aerthpool: aquachain-1.aquanetwork.co 
+aerthpool: http://aquachain-1.aquanetwork.co
 
-protopool: pool.aquachain.net
+protopool: http://pool.aquachain.net
 
 Comining: http://comining.io/
 
