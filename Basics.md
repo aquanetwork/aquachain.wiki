@@ -18,6 +18,8 @@ Coin reward: 1
 
 Max Supply: ~42mil
 
+Chain ID: 61717561
+
 ## User Manual
 
 This wiki is able to be edited by anyone.
