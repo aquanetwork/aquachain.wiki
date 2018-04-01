@@ -1,0 +1,11 @@
+This page will act as a public road map, with no time constraints, with any roadblocks in parenthesis
+
+HF requires a hard fork, and Features can be implemented at any time.
+
+  * HF: Hashing Algorithm - Switching from ethash
+  * Feature: GUI wallet - Just for balance / sending / check tx
+  * Feature: Chat and Announcements via Whisper protocol
+  * HF: Privacy / Fungibility
+  * HF: Kill contract after 10,000 blocks (what to do with AQUA inside the contract?)
+  * Feature: Funding system, inspired by monero's ffs
+  * Feature: Proof of Stake (collateral) Escrow System (see Poscrow)
