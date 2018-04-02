@@ -117,7 +117,7 @@ debug.verbosity(6) // highest logging level, 3 is default
 
 See [Mining](Mining)
 
-### **Halp**
+### **Help**
 
 [Telegram](https://t.me/AquaCrypto)
 
