@@ -2,7 +2,7 @@
 
 ### What is Aquachain?
 
-Aquachain is a distributed computing platform based on proof of work chain technology. Its not a company, and there was no ICO, no pre-mine, no dev fund, no pre-sale, etc. Transactions, once mined, are irreversible and uncensorable.  It is not meant to be a token platform. Contracts deployed on the Aquachain are not guaranteed for longer than 10,000 blocks.
+Aquachain is a distributed computing platform based on proof of work chain technology. Its not a company, and there was no ICO, no pre-mine, no dev fund, no pre-sale, etc. Transactions, once mined, are irreversible and uncensorable.  It is not a token platform.
 
 Aquachain is the blockchain, [_AQUA_](Acquiring) is the fuel. You need _AQUA_ to create and interact with contracts, store data, and to send transactions (as a tx fee).
 
