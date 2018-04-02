@@ -51,7 +51,15 @@ One can be generated in three ways:
 
 **Sending coins from the console:**
 
+### Most important commands
+
 Check balance with `aqua.balance(aqua.coinbase)`
+
+Check all accounts balances: `balance()`
+
+Send a transaction (easy way): `send`
+
+### Sending a transaction the hard way
 
 Before sending coins, you must unlock the account:
 
@@ -76,11 +84,14 @@ var tx = {from: aqua.accounts[0], to: destination, gasPrice: web3.toWei(20, "gwe
 aqua.sendTransaction(tx);
 ```
 
-### Useful Commands 
+### Useful Console Commands 
 
-Press tab twice to autocomplete
+(Save time! Press tab twice to auto-complete everything.)
 
 ```
+balance()
+aqua.balance(aqua.coinbase)
+send
 admin.nodeInfo.enode
 net.listening
 net.peerCount
