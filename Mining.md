@@ -4,6 +4,8 @@
 
 [ethminer 0.13](https://github.com/ethereum-mining/ethminer/releases/tag/v0.13.0)
 
+There have been reports that ethminer 0.14 is not compatible for some reason.
+
 ## Pool mining:
 
 Create a new account with `aquachain.exe account new`. 
