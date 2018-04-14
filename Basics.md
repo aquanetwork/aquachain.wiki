@@ -10,7 +10,7 @@ Symbol: Ⱥ or AQUA
 
 Difficulty: 240 seconds (4 minutes)
 
-Hashing Algorithm: ethash (for now...)
+Hashing Algorithm: ethash/argon2id
 
 Difficulty Readjust: Every block
 
