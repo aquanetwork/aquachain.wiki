@@ -1,3 +1,5 @@
+Running a full node is easy. Just run aquachain, and make sure you can accept incoming connections on port `21303` (default). One easy, fast way is to enable UPNP in your router.
+
 Allow **UPNP** in your router settings, _enable_ and _apply changes_ (go to 192.168.1.1 and log in)
 
 Then, run the _aquachain_ command.
