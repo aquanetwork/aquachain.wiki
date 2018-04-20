@@ -16,6 +16,10 @@ aqua.sendTransaction({from:aqua.coinbase,data:'6060604052341561000f57600080fd5b6
 
 ## Source Code
 
+The above contract was made with solidity language, compiled on the Remix browser compiler.
+
+For now, it works. No guarantees that nonzero balance contracts will not be destroyed (but re-deployable) after 10000 blocks.
+
 ```
 pragma solidity ^0.4.18;
 
