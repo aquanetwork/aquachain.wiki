@@ -1,5 +1,7 @@
 Something that sets Aquachain apart from other crypto is that we are able to write programs that exist on our blockchain.
 
+Note that contracts deployed on the aquachain are not guaranteed for longer than 10000 blocks. This is to encourage re-deploying useful contracts, while forgetting about unused ones.
+
 Below is an example contract deployed on the aquachain at _0xF179C8ec4cE31d8B9f16fA12c88A6091fD06d62a_
 
 It is a simple contract that demonstrates two things:
