@@ -3,7 +3,7 @@
 Besides mining, here are some ways to acquire Aqua:
 
   * Over the counter (OTC) trading in the [discord](https://discord.gg/udXYDyB) or [telegram](@AquaCrypto) chats
-  * Receive tips inside the [telegram](https://t.me/AquaCrypto) chat
+  * Receive tips inside the [telegram](https://t.me/AquaCrypto) chat via the bot
   * List your product/service at the [Vendors](Vendors) wiki page
 
 In the future:
