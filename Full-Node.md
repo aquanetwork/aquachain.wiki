@@ -1,8 +1,8 @@
 Allow **UPNP** in your router settings, _enable_ and _apply changes_ (go to 192.168.1.1 and log in)
 
-Then, run the _aquachain_ command. Adjust the maxpeers to any number (over 50!)
+Then, run the _aquachain_ command.
 
-`aquachain.exe -maxpeers 100 console`
+`aquachain.exe`
 
 ![dlink how to](http://sim.dlink.ca/images/faqs/How_do_I_disable_upnp_on_my_dir_series_router/Step3.jpg)
 
