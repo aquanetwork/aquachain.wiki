@@ -2,7 +2,7 @@ This page will act as a public road map, with no time constraints, with any road
 
 HF requires a hard fork, and Features can be implemented at any time.
 
-  * HF: Hashing Algorithm - Switching from ethash
+  * FINISHED: HF: POW Hashing Algorithm - Switching from ethash (hash abstraction activating block 22800)
   * Feature: GUI wallet - Just for balance / sending / check tx
   * Feature: Chat and Announcements via Whisper protocol
   * HF: Privacy / Fungibility
