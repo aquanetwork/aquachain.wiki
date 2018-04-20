@@ -1,3 +1,5 @@
+# POSCROW (Proof of Stake Escrow)
+
 Very rough draft (aerth):
 
 alice and bob find escrow parties that have more aqua than the tx is worth. need X number of them, from each team. need 2/3 able (no even numbers)
