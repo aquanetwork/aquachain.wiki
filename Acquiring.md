@@ -12,3 +12,5 @@ In the future:
   * Website plugins (with Metamask)
   * Decentralized Exchanges
   * Centralized Exchanges
+  * Atomic swaps with other coins that have the ability
+  * POSCROW contract (see [Poscrow](Poscrow))
