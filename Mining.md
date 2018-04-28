@@ -7,6 +7,8 @@ Make sure to set a good password
 
 Please consider running a [full node](Full-Node) while you mine! It helps everyone stay synced and creates network strength!
 
+Grab the [aquaminer](https://github.com/aquanetwork/aquachain/releases/tag/aquaminer-v0.3)
+
 ### Command for mining
 
 #### CPU
