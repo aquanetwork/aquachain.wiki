@@ -54,7 +54,7 @@ cd $(go env GOPATH)/src/github.com/aquanetwork/aquachain
 
 In the base directory of the repository, you can run a variety of 'make' targets.
 
-They are built in the ./build/bin directory.
+When finished compiling, they are in the `./build/bin` directory.
 
 Aquachain command
 
@@ -84,3 +84,22 @@ aquachain-linux-amd64     aquachain-windows-386     swarm
 aquachain-linux-arm       aquachain-windows-amd64   test
 
 ```
+
+## Cross Compilation
+
+This is how releases are made, with Docker and xgo. Here we build only amd64 targets, Windows, Linux, OSX (darwin).
+
+`xgo -out aquachain-1.5.2 --remote https://github.com/aquanetwork/aquachain  --branch master --pkg cmd/aquachain --targets='*/amd64' github.com/aquanetwork/aquachain`
+
+Then zip:
+
+```
+for i in aquachain-1.5.2-*; do zip $i.zip $i; done
+```
+
+Then hash:
+
+```
+sha256sum * | grep -v zip
+```
+
