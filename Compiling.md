@@ -2,6 +2,7 @@
 
 You will need the latest version of the Go programming language.
 
+If you already have the go1.10.1 installed, skip to [download-aquachain-monorepo](#download-aquachain-monorepo)
 
 
 ### Installing Go on Linux
