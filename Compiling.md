@@ -52,6 +52,17 @@ go get -v -d github.com/aquanetwork/aquachain
 cd $(go env GOPATH)/src/github.com/aquanetwork/aquachain
 ```
 
+If you are contributing, you will want to 'fork' the main repo on github, and add your fork like so, changing `your-name` and `patch-1` to whatever you need:
+
+```
+git remote add fork git@github.com:yourname/aquachain.git
+git checkout -b patch-1
+```
+
+When done making commits, use `git push fork patch-1` and open a pull request.
+
+
+
 In the base directory of the repository, you can run a variety of 'make' targets.
 
 When finished compiling, they are in the `./build/bin` directory.
