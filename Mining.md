@@ -20,11 +20,10 @@ Pool mining with aquaminer command:
 
 These are the currently known pools, add to this list if one is discovered!
 
-aerthpool: http://pool.aquachain-foundation.org
-
-protopool: http://pool.aquachain.net
-
-Comining: http://comining.io/
+http://pool.aquachain-foundation.org
+http://aqua.signal2noi.se/
+http://pool.aquachain.net
+http://comining.io/
 
 ## Solo mining:
 
