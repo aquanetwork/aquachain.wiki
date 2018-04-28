@@ -1,7 +1,7 @@
 
 ## Pool mining:
 
-Create a new account with `aquachain.exe account new` (console wallet) or `aquachain.exe paper` (long term hodl)
+Create a new account with `aquachain.exe account new` (console wallet) or `aquachain.exe paper` (not password encrypted)
 
 Make sure to set a good password
 
