@@ -61,7 +61,7 @@ git checkout -b patch-1
 
 When done making commits, use `git push fork patch-1` and open a pull request.
 
-
+## Compiling
 
 In the base directory of the repository, you can run a variety of 'make' targets.
 
