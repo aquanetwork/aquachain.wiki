@@ -1,10 +1,3 @@
-## GPU Mining software (good for mining before block 22800)
-
-[ethminer 0.11](https://github.com/ethereum-mining/ethminer/releases/tag/v0.11.0)
-
-[ethminer 0.13](https://github.com/ethereum-mining/ethminer/releases/tag/v0.13.0)
-
-There have been reports that ethminer 0.14 is not compatible for some reason.
 
 ## Pool mining:
 
@@ -21,17 +14,7 @@ Please consider running a [full node](Full-Node) while you mine! It helps everyo
 For solo mining, scroll down a bit.
 
 Pool mining with aquaminer command:
-`./aquaminer -F http://pool.aquachain-foundation.org:8888/<address>/<worker>`
-
-#### GPU (up to block 22800)
-
-AMD cards:
-
-`ethminer.exe -F http://aquachain-1.aquanetwork.co:19998/<address>/<worker> -G --farm-recheck 200`
-
-Nvidia cards:
-
-`ethminer.exe -F http://aquachain-1.aquanetwork.co:19998/<address>/<worker> -U --farm-recheck 200`
+`./aquaminer.exe -r 1s -F http://pool.aquachain-foundation.org:8888/<address>/<worker>`
 
 ### Pools:
 
@@ -69,10 +52,10 @@ miner.setAquabase('0x3317e8405e75551ec7eeeb3508650e7b349665ff')
 
 **or in your *.bat* file:**
 
-```
 
+```
 start aquachain-gpu.exe -aquabase '0x3317e8405e75551ec7eeeb3508650e7b349665ff' -rpc console
 timeout /t 30
-start ethminer.exe -v 8 -F http://127.0.0.1:8543
+start aquaminer.exe -r 1s -F http://127.0.0.1:8543
 
 ```
