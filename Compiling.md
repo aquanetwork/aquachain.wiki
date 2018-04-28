@@ -2,7 +2,9 @@
 
 You will need the latest version of the Go programming language.
 
-### Linux
+
+
+### Installing Go on Linux
 
 ```
 wget https://dl.google.com/go/go1.10.1.linux-amd64.tar.gz
@@ -21,6 +23,27 @@ which go
 go version
 ```
 
+### Installing Go on Mac OS X
+
+```
+wget https://dl.google.com/go/go1.10.1.darwin-amd64.pkg
+sudo tar xvaf go1.10.1.darwin-amd64.pkg -C /usr/local/
+```
+Add go to path (consider adding this to $HOME/.bashrc)
+
+```
+export PATH=$PATH:/usr/local/go/bin
+```
+
+Check go is installed
+
+```
+which go
+go version
+```
+
+
+
 ## Download Aquachain Monorepo
 
 ```
@@ -29,7 +52,3 @@ cd $(go env GOPATH)/src/github.com/aquanetwork/aquachain
 make
 make aquaminer
 ```
-
-### Windows
-
-### Mac
