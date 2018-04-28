@@ -50,6 +50,37 @@ go version
 ```
 go get -v -d github.com/aquanetwork/aquachain
 cd $(go env GOPATH)/src/github.com/aquanetwork/aquachain
+```
+
+In the base directory of the repository, you can run a variety of 'make' targets.
+
+They are built in the ./build/bin directory.
+
+Aquachain command
+
+```
 make
+```
+
+Aquaminer command
+
+```
 make aquaminer
+```
+
+Available make targets on linux
+
+```
+all                       aquachain-linux-arm-5     aquaminer
+android                   aquachain-linux-arm-6     archive
+aquachain                 aquachain-linux-arm64     clean
+aquachain-cross           aquachain-linux-arm-7     devtools
+aquachain-darwin          aquachain-linux-mips      evm
+aquachain-darwin-386      aquachain-linux-mips64    install
+aquachain-darwin-amd64    aquachain-linux-mips64le  ios
+aquachain-linux           aquachain-linux-mipsle    race
+aquachain-linux-386       aquachain-windows         release
+aquachain-linux-amd64     aquachain-windows-386     swarm
+aquachain-linux-arm       aquachain-windows-amd64   test
+
 ```
