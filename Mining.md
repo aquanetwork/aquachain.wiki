@@ -60,3 +60,9 @@ timeout /t 30
 start aquaminer.exe -r 1s -F http://127.0.0.1:8543
 
 ```
+
+
+### CPU Benchmarks
+
+i7 6700k ~ 150KH/s
+i5 6600k ~ 200KH/s
