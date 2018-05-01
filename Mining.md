@@ -65,4 +65,14 @@ start aquaminer.exe -r 1s -F http://127.0.0.1:8543
 ### CPU Benchmarks
 
   * i7 6700k ~ 150KH/s
-  * i5 6600k ~ 200KH/s
+
+add to this list
+
+```
+i3 	28.89 KH 	26.84 KH 	1 minute ago
+i5 	137.78 KH 	122.15 KH 	1 minute ago
+X4 620 	33.33 KH 	25.92 KH 	2 minutes ago
+```
+
+
+  * Raspberry Pi (first generation) 150 H/s :face_with_head_bandage: 
