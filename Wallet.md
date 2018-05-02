@@ -1,13 +1,18 @@
-### **First Boot**
+#### **First Boot**
 
-To get started, download the latest release **only from** https://github.com/aquanetwork/aquachain/releases
+To get started, build (see [Compiling](Compiling)) or download the latest release **only from** https://github.com/aquanetwork/aquachain/releases
 
 Unzip the archive, and double click the `aquachain.exe` application to open the javascript console.
 
-When you open the program, you immediately start finding nodes and synchronizing with the network. It should take under 5 minutes to sync the entire chain at this time.
+When you open the program, you immediately start finding nodes and synchronizing with the network. It should take under 5 minutes to sync the entire chain at this time. 
+
+
+## Startup Options
 
 Some times you might need to start aquachain with a certain command, or flags:
 
+
+### Example command arguments
 ```
 aquachain.exe account new # create new account
 aquachain.exe -h # show help
@@ -16,28 +21,23 @@ aquachain.exe daemon # no console
 aquachain.exe removedb # delete blockchain (keeping private keys)
 ```
 
-Inside the console, you see the **AQUA>** prompt.
+### Disabling P2P
+To disable p2p, use `-nodiscover` and `-maxpeers 0` flags
 
-It is a javascript console, with (tab) autocomplete and (up/down) command history.
 
-Load a script with the `loadScript('filename')` function.
+## Aquachain Console
 
-List accounts with `aqua.accounts`
+You know if you are in the aquachain console if you see the **AQUA>** prompt. It is a javascript console, with (tab) auto-complete and (up/down) command history.
 
-Check all balances with `balance()`
+
+  * Load a local script with the `loadScript('filename')` function.
+  * List accounts with `aqua.accounts`
+  * Check all balances with `balance()`
+
+### Send a transaction
 
 Start a transaction by typing `send` and press enter (type `n` or `ctrl+c` to cancel)
 
-
-### Import Private Key
-
-If you created a wallet with `aquachain.exe paper` or `aquachain wallet` you will have an unprotected private key. To send coins from the account derived from this key, you must import it into the console.
-
-to import a private key into the aquachain console:
-
-prepare your private key as a **simple text file with no spaces**. name it anything.txt for example
-
-run `aquachain.exe account import anything.txt`
 
 ### **Wallet**
 
@@ -112,3 +112,16 @@ web3.aqua.getBlock(BLOCK_NUMBER).hash
 aqua.syncing
 debug.verbosity(6) // highest logging level, 3 is default
 ```
+
+
+### Import Private Key
+
+If you created a wallet with `aquachain.exe paper` or `aquachain wallet` you will have an unprotected private key. To send coins from the account derived from this key, you must import it into the console.
+
+to import a private key into the aquachain console:
+
+prepare your private key as a **simple text file with no spaces**. name it anything.txt for example
+
+run `aquachain.exe account import anything.txt`
+
+make sure to delete/shred the private key if it has successfully been imported.
