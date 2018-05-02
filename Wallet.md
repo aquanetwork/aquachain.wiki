@@ -34,9 +34,6 @@ You know if you are in the aquachain console if you see the **AQUA>** prompt. It
   * List accounts with `aqua.accounts`
   * Check all balances with `balance()`
 
-### Send a transaction
-
-Start a transaction by typing `send` and press enter (type `n` or `ctrl+c` to cancel)
 
 
 ### **Wallet**
@@ -49,7 +46,10 @@ One can be generated in three ways:
 * [aquapaper.exe](https://github.com/aquanetwork/aquachain/releases/tag/paper-0.0) paper wallet generator (now built-in! use `aquachain.exe paper`)
 * inside the experimental [webwallet](https://github.com/aquanetwork/aquachain/releases/tag/paper-0.0) browser app (now built-in! use `aquachain.exe wallet`) and connect to your local instance
 
-**Sending coins from the console:**
+### Send a transaction
+
+Start a transaction by typing `send` and press enter (type `n` or `ctrl+c` to cancel)
+
 
 ### Most important commands
 
