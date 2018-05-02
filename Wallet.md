@@ -19,6 +19,9 @@ aquachain.exe -h # show help
 aquachain.exe version # show version
 aquachain.exe daemon # no console
 aquachain.exe removedb # delete blockchain (keeping private keys)
+aquachain.exe wallet # opens browser based wallet
+aquachain.exe paper 10 ## generates ten addresses
+aquachain.exe paper -vanity 123 10 ## generates ten addresses beginning with 0x123
 ```
 
 ### Disabling P2P
