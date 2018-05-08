@@ -1,19 +1,23 @@
 
 ## Pool mining:
 
-Create a new account with `aquachain.exe account new` (console wallet) or `aquachain.exe paper` (not password encrypted)
+For solo mining, scroll down a bit.
 
-Make sure to set a good password
+### Create new wallet
 
-Please consider running a [full node](Full-Node) while you mine.
+`aquachain.exe account new` (console wallet)
 
-Grab the [aquaminer](https://github.com/aquanetwork/aquachain/releases/tag/aquaminer-v0.3.2)
+or 
+
+`aquachain.exe paper` (not password encrypted)
+
+Make sure to set a good password. Don't forget it.
+
+Download the [aquaminer](https://github.com/aquanetwork/aquachain/releases/tag/aquaminer-v0.3.2) tool.
 
 ### Command for mining
 
 #### CPU
-
-For solo mining, scroll down a bit.
 
 Pool mining with aquaminer command:
 
@@ -25,6 +29,8 @@ These are the currently known pools, add to this list if one is discovered!
 
   * http://pool.aquachain-foundation.org
   * http://aqua.signal2noi.se/
+
+Please consider running a [full node](Full-Node) while you mine.
 
 ## Solo mining:
 
