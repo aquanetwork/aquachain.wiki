@@ -16,6 +16,7 @@ Grab the [aquaminer](https://github.com/aquanetwork/aquachain/releases/tag/aquam
 For solo mining, scroll down a bit.
 
 Pool mining with aquaminer command:
+
 `./aquaminer.exe -r 1s -F http://pool.aquachain-foundation.org:8888/<address>/<worker>`
 
 ### Pools:
@@ -24,16 +25,16 @@ These are the currently known pools, add to this list if one is discovered!
 
   * http://pool.aquachain-foundation.org
   * http://aqua.signal2noi.se/
-  * http://pool.aquachain.net
-  * http://comining.io/
 
 ## Solo mining:
+
+**Don't solo mine unless you are running a pool, or have lots of rigs.**
 
 Be sure to **wait and sync before mining**.  It doesn't take long.
 
 Also be sure to **have peers** and check a block explorer to see the current block number and hash.
 
-Compare, see that you are fully synced. Then, start mining with `miner.start()` or `miner.start(2)` to limit threads. 
+Compare, see that you are fully synced. Then, start mining with `miner.start()` or `miner.start(2)` to limit threads.
 
 You can solo mine with the aquaminer command by starting your full node with the -rpc flag (and consider the -aquabase flag)
 
@@ -64,6 +65,8 @@ start aquaminer.exe -r 1s -F http://127.0.0.1:8543
 
 ### CPU Benchmarks
 
+See `#hashrate-reports` channel for many more: https://discord.gg/6eqCg2T
+
   * i7 6700k ~ 150KH/s
 
 add to this list
@@ -73,6 +76,5 @@ i3 	28.89 KH 	26.84 KH 	1 minute ago
 i5 	137.78 KH 	122.15 KH 	1 minute ago
 X4 620 	33.33 KH 	25.92 KH 	2 minutes ago
 ```
-
 
   * Raspberry Pi (first generation) 150 H/s :face_with_head_bandage: 
