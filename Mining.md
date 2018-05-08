@@ -7,7 +7,7 @@ Make sure to set a good password
 
 Please consider running a [full node](Full-Node) while you mine.
 
-Grab the [aquaminer](https://github.com/aquanetwork/aquachain/releases/tag/aquaminer-v0.3)
+Grab the [aquaminer](https://github.com/aquanetwork/aquachain/releases/tag/aquaminer-v0.3.2)
 
 ### Command for mining
 
