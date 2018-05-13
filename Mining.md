@@ -5,6 +5,8 @@ For solo mining, scroll down a bit.
 
 ### Create new wallet
 
+Grab [aquachain.exe](https://github.com/aquanetwork/aquachain/releases/tag/1.5.5) (or `aquachain` mac/linux)
+
 `aquachain.exe account new` (console wallet)
 
 or 
@@ -13,7 +15,7 @@ or
 
 Make sure to set a good password. Don't forget it.
 
-Download the [aquaminer](https://github.com/aquanetwork/aquachain/releases/tag/aquaminer-v0.3.2) tool.
+Download the [aquaminer](https://github.com/aquanetwork/aquachain/releases/tag/1.5.5) tool.
 
 ### Command for mining
 
