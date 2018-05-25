@@ -30,7 +30,8 @@ Pool mining with aquaminer command:
 These are the currently known pools, add to this list if one is discovered!
 
   * http://pool.aquachain-foundation.org
-  * http://aqua.signal2noi.se/
+  * https://aqua.signal2noi.se/
+  * https://aquapool.rplant.xyz
 
 Please consider running a [full node](Full-Node) while you mine.
 
