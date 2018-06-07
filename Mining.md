@@ -45,6 +45,10 @@ Pool mining with aquaminer command:
 
 `./aquaminer.exe -r 1s -F http://pool.aquachain-foundation.org:8888/<address>/<worker>`
 
+`-t` flag for number of cpu (default all)
+
+`./aquaminer.exe -r 1s -F http://pool.aquachain-foundation.org:8888/<address>/<worker>`
+
 ### Pools:
 
 These are the currently known pools, add to this list if one is discovered!
@@ -70,9 +74,9 @@ You can solo mine with the aquaminer command by starting your full node with the
 
 This assumes your AQUA node will be running from LAN 192.168.1.3, with other workers on the same lan.
 
-One window: `aquachain.exe -rpc -rpcaddr 192.168.1.3 -aquabase 0x3317e8405e75551ec7eeeb3508650e7b349665ff`
+NODE: `aquachain.exe -rpc -rpcaddr 192.168.1.3 -aquabase 0x3317e8405e75551ec7eeeb3508650e7b349665ff`
 
-Another window: `aquaminer.exe -t <n> -r 3s`
+WORKERS: `aquaminer.exe -f http://192.168.1.3:8543 -t <NUM-OF-CPU> -r 3s`
 
 Also consider running [open aquachain pool](https://github.com/aquachain/open-aquachain-pool)
 
