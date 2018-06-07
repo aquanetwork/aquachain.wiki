@@ -8,7 +8,7 @@ alice puts aqua in the contract, tells bob and the escrow panel the contract
 
 contract has something like Asking() which returns an exact btc amount for the total package , Amount()
 
-so me u and joe are escrow panel and sign up by putting that amoutn in the contract in a separate function, like Help() with any amoutn higher than Amount() returns
+so me you and joe are escrow panel and sign up by putting that amount in the contract in a separate function, like Help() with any amount higher than Amount() returns
 
 alice has put in 10 aqua, asking 1 btc. 
 
@@ -20,7 +20,7 @@ so me u and joe put 10 aqua in, and so did alice.
 
 bob sends his btc. knowing its now safe
 
-me u and joe receive the tx hash from bob, we insert it into the contract
+me you and joe receive the tx hash from bob, we insert it into the contract
 
 alice just got bob's btc, her aqua is still in the contract 
 
@@ -28,4 +28,4 @@ since me u and joe agree on the same tx hash, we get our aqua back.
 
 alice's aqua gets released to bob.
 
-me u and joe got a little extra for participating honestly
+me you and joe got a little extra for participating honestly
