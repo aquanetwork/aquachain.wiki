@@ -37,7 +37,7 @@ Download the [aquaminer](https://github.com/aquanetwork/aquachain/releases/tag/1
 
 Choose a pool from those listed on [aquachain.github.io](https://aquachain.github.io) or check our bitcoin talk [ANN](https://bitcointalk.org/index.php?topic=3138231.new#new) for newer ones.
 
-Replace 'pool.aquachain-foundation.org:8888' with the chosen pool and port configuration.
+Replace `pool.aquachain-foundation.org:8888` with the chosen pool and port configuration.
 
 #### CPU
 
