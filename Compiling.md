@@ -46,6 +46,19 @@ go version
 
 
 
+## Installing Aquachain RPC node on openbsd
+
+Install git, go, build aquachain and start RPC server on 127.0.0.1:8543
+
+```
+pkg_add git
+pkg_add go
+go get -d -v gitlab.com/aquachain/aquachain
+cd go/src/gitlab.com/aquachain/aquachain/
+make
+./build/bin/aquachain -rpc
+```
+
 ## Download Aquachain Monorepo
 
 ```
