@@ -51,8 +51,10 @@ go version
 Install git, go, build aquachain and start RPC server on 127.0.0.1:8543
 
 ```
+su
 pkg_add git
 pkg_add go
+exit
 go get -d -v gitlab.com/aquachain/aquachain
 cd go/src/gitlab.com/aquachain/aquachain/
 make
