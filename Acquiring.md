@@ -2,15 +2,12 @@
 
 Besides mining, here are some ways to acquire Aqua:
 
+  * [Bisq](https://bisq.network) decentralized Bitcoin exchange
   * Over the counter (OTC) trading in the [discord](https://discord.gg/udXYDyB) or [telegram](@AquaCrypto) chats
-  * Receive tips inside the [telegram](https://t.me/AquaCrypto) chat via the bot
   * List your product/service at the [Vendors](Vendors) wiki page
 
-In the future:
 
-  * Faucet
-  * Website plugins (with Metamask)
-  * Decentralized Exchanges
+In the future:
   * Centralized Exchanges
   * Atomic swaps with other coins that have the ability
-  * POSCROW contract (see [Poscrow](Poscrow))
+  * POSCROW contract if somebody deploys it(see [Poscrow](Poscrow))
