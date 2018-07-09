@@ -56,9 +56,10 @@ See https://github.com/aquanetwork/aquachain/issues/27
 These are the currently known pools, add to this list if one is discovered!
 
   * http://pool.aquachain-foundation.org
+  * https://aquacha.in
   * https://aqua.signal2noi.se/
   * https://aquapool.rplant.xyz
-  * https://aquacha.in (testnet)
+
 
 ## Solo mining:
 
@@ -72,7 +73,9 @@ To reduce orphan blocks, also be sure to **have peers** and check a block explor
 
 Compare, see that you are fully synced. Then, start mining with `miner.start()` or `miner.start(2)` to limit threads (to 2 for example).
 
-You can solo mine with the aquaminer command by starting your full node with the -rpc flag (and consider the -aquabase flag)
+You can solo mine with the aquaminer command by starting your full node with the -mine flag (and consider the -aquabase flag so your solo-miner doesnt need to hold a key)
+
+### Solo farm
 
 This assumes your AQUA node will be running from LAN 192.168.1.3, with other workers on the same lan.
 
