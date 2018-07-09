@@ -35,13 +35,15 @@ Download the [aquaminer](https://github.com/aquanetwork/aquachain/releases/tag/1
 
 ### Command for mining
 
-Choose a pool from those listed on [aquachain.github.io](https://aquachain.github.io) or check our bitcoin talk [ANN](https://bitcointalk.org/index.php?topic=3138231.new#new) for newer ones.
+Choose a pool from those listed on [pool status](https://aquacha.in/status/miners) or [aquachain.github.io](https://aquachain.github.io) or check our bitcoin talk [ANN](https://bitcointalk.org/index.php?topic=3138231.new#new) for newer ones.
 
 Replace `pool.aquachain-foundation.org:8888` with the chosen pool and port configuration.
 
 #### CPU
 
 Pool mining with aquaminer command:
+
+See https://github.com/aquanetwork/aquachain/issues/27
 
 `./aquaminer.exe -r 1s -F http://pool.aquachain-foundation.org:8888/<address>/<worker>`
 
