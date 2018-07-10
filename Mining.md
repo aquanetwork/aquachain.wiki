@@ -79,7 +79,7 @@ You can solo mine with the aquaminer command by starting your full node with the
 
 This assumes your AQUA node will be running from LAN 192.168.1.3, with other workers on the same lan.
 
-NODE: `aquachain.exe -rpc -rpcaddr 192.168.1.3 -aquabase 0x3317e8405e75551ec7eeeb3508650e7b349665ff`
+NODE: `aquachain.exe -keystore nokeys -rpc -rpcaddr 192.168.1.3 -aquabase 0x3317e8405e75551ec7eeeb3508650e7b349665ff`
 
 WORKERS: `aquaminer.exe -f http://192.168.1.3:8543 -t <NUM-OF-CPU> -r 3s`
 
