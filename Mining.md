@@ -109,7 +109,7 @@ start aquaminer-0.4.exe -r 1s -F http://127.0.0.1:8543
 
 ### CPU Benchmarks
 
-See `#hashrate-reports` channel for many more: https://discordapp.com/invite/6eqCg2T
+See `#hashrate-reports` channel for many more: https://discord.gg/feEUajj
 
   * i7 6700k ~ 150KH/s
 
