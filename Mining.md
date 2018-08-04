@@ -1,3 +1,11 @@
+## New Mining Software
+
+do not use aquaminer unless testing. you wont get good hashrates compared to the c++ miner.
+
+now, use aquacppminer.
+
+Grab it here: https://bitbucket.org/cryptogone/aquacppminer/downloads
+
 ## Pool mining
 
 ### Create new wallet
@@ -31,7 +39,7 @@ Add `0x` and that is your address. Like this: `0x1a7a0c0fd8d138f132b6a2ce22a715a
 
 Once you are mining, see [Wallet](Wallet) for more information about using the wallet.
 
-Download the [aquaminer](https://github.com/aquanetwork/aquachain/releases/tag/1.5.5) tool.
+Download the [aquacppminer](https://bitbucket.org/cryptogone/aquacppminer/downloads) tool.
 
 ### Command for mining
 
@@ -41,7 +49,7 @@ Replace `pool.aquachain-foundation.org:8888` with the chosen pool and port confi
 
 #### CPU
 
-Pool mining with aquaminer command:
+Pool mining with aquaminer command (now outdated, use for testing):
 
 See https://github.com/aquanetwork/aquachain/issues/27
 
