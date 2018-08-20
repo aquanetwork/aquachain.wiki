@@ -75,17 +75,23 @@ These are the currently known pools, add to this list if one is discovered!
 
 ## Solo mining:
 
-Please consider running a [full node](Full-Node) while you mine.
+* **Don't solo mine unless you are running a pool, or have lots of rigs.**
 
-**Don't solo mine unless you are running a pool, or have lots of rigs.**
+* **Dont keep your keys on your RPC server**
+
+* **Consider `-keystore dummykeys -aquabase 0x1234567abcdef12345600000` to mine to a specific address without having the key available.** 
 
 Be sure to **wait and sync before mining**.  It doesn't take long.
 
 To reduce orphan blocks, also be sure to **have peers** and check a block explorer to see the current block number and hash.
 
-Compare, see that you are fully synced. Then, start mining with `miner.start()` or `miner.start(2)` to limit threads (to 2 for example).
+Do not key any keys inside the "nokeys" directory.
 
-You can solo mine with the aquaminer command by starting your full node with the -mine flag (and consider the -aquabase flag so your solo-miner doesnt need to hold a key)
+Run your RPC server like so: `aquachain -rpc -rpcaddr 192.168.1.5 -datadir mining -keystore nokeys -aquabase 0x3317e8405e75551ec7eeeb3508650e7b349665ff`
+
+Later, to spend and use the AQUA console, just double click aquachain. This way, you keep your keys safe (in the default keystore dir) and don't mix `datadir`, this can prevent RPC attacks.
+
+Please see the many cases where people have lost their ETH because leaving RPC open for even one minute.
 
 ### Solo farm
 
@@ -93,44 +99,20 @@ This assumes your AQUA node will be running from LAN 192.168.1.3, with other wor
 
 NODE: `aquachain.exe -keystore nokeys -rpc -rpcaddr 192.168.1.3 -aquabase 0x3317e8405e75551ec7eeeb3508650e7b349665ff`
 
-WORKERS: `aquaminer.exe -f http://192.168.1.3:8543 -t <NUM-OF-CPU> -r 3s`
+WORKERS: `aquacppminer --solo -F http://xxx.xxx.xxx.xxx:8543/`
 
-Also consider running [open aquachain pool](https://github.com/aquachain/open-aquachain-pool)
+Also consider running a pool! [open-aquachain-pool](https://github.com/aquachain/open-aquachain-pool)
+
+and see mining proxy: [aquachain-proxy](https://github.com/rplant8/aquachain-proxy)
 
 **Coinbase**
 
-If you create an account with `aquachain.exe account new`, your _coinbase_ (where the mining rewards go) is the first account created (_account[0]_)
-
-**To change this**, use the `-aquabase` flag or this AQUA console command:
+use the `-aquabase` flag, or from console:
 
 ```
 miner.setAquabase('0x3317e8405e75551ec7eeeb3508650e7b349665ff')
 ```
 
-**or in your *.bat* file:**
-
-**MINING GUIDE**
-
-SOLO MINE:
-```
-start aquachain-1.5.5.exe -aquabase '0x3317e8405e75551ec7eeeb3508650e7b349665ff' -rpc console
-timeout /t 30
-start aquaminer-0.4.exe -r 1s -F http://127.0.0.1:8543
-
-```
-
 ### CPU Benchmarks
 
 See `#hashrate-reports` channel for many more: https://discord.gg/feEUajj
-
-  * i7 6700k ~ 150KH/s
-
-add to this list
-
-```
-i3 	28.89 KH 	26.84 KH 	1 minute ago
-i5 	137.78 KH 	122.15 KH 	1 minute ago
-X4 620 	33.33 KH 	25.92 KH 	2 minutes ago
-```
-
-  * Raspberry Pi (first generation) 150 H/s :face_with_head_bandage: 
