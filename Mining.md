@@ -6,9 +6,9 @@ now, use aquacppminer.
 
 Grab it here: https://bitbucket.org/cryptogone/aquacppminer/downloads
 
-[Pool Mining](Pool-Mining)
+[Pool Mining](#Pool-Mining)
 
-[Solo Mining](Solo-Mining)
+[Solo Mining](#Solo-Mining)
 
 ## Pool mining
 
