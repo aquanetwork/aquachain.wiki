@@ -59,7 +59,7 @@ See https://github.com/aquanetwork/aquachain/issues/27
 
 `./aquaminer.exe -r 1s -F http://pool.aquachain-foundation.org:8888/<address>/<worker>`
 
-Here replace `<address>` with your wallet address and `<worker>` with any custom name for the CPU you are using with your address. Remember multiple workers can be user with a single wallet address and in this case all paid money will go to the same address.
+Here replace `<address>` with your wallet address and `<worker>` with any custom name for the CPU you are using with your address. Remember multiple workers can be used with a single wallet address and in this case all paid money will go to the same wallet.
 
 `-t` flag for number of cpu (default all)
 
