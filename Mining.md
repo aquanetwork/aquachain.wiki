@@ -1,10 +1,16 @@
 ## New Mining Software
 
-do not use aquaminer unless testing. you wont get good hashrates compared to the c++ miner.
+ATTN: do not use aquaminer unless testing. you wont get good hashrates compared to the c++ miner.
 
 now, use aquacppminer.
 
 Grab it here: https://bitbucket.org/cryptogone/aquacppminer/downloads
+
+## Aquachain Miner Resources
+
+  * [Hashrate Distribution](https://explorer.aqua.signal2noi.se/stats/miner_hashrate)
+  * [Network Pool Status](https://aquacha.in/status/miners)
+  * [Mining Calculator](https://docs.google.com/spreadsheets/d/1MIe8YDY8ORBDukZDmlrG6QQx1Fw0wckKZxh4pJUDAxw/edit?usp=sharing)
 
 [Pool Mining](#pool-mining)
 
