@@ -2,15 +2,15 @@
 
 You will need the latest version of the Go programming language.
 
-If you already have the go1.10.1 installed, skip to [download-aquachain-monorepo](#download-aquachain-monorepo)
+If you already have the go1.11 installed, skip to [Downloading The Source](#downloading-the-source)
 
-If there is a newer version of go, use that.
+If there is a [newer version of go](https://golang.org/dl/), use that instead.
 
 ### Installing Go on Linux
 
 ```
-wget https://dl.google.com/go/go1.10.1.linux-amd64.tar.gz
-sudo tar xvaf go1.10.1.linux-amd64.tar.gz -C /usr/local/
+wget https://dl.google.com/go/go1.11.linux-amd64.tar.gz
+sudo tar xvaf go1.11.linux-amd64.tar.gz -C /usr/local/
 ```
 Add go to path (consider adding this to $HOME/.bashrc)
 
@@ -28,8 +28,8 @@ go version
 ### Installing Go on Mac OS X
 
 ```
-wget https://dl.google.com/go/go1.10.1.darwin-amd64.pkg
-sudo tar xvaf go1.10.1.darwin-amd64.pkg -C /usr/local/
+wget https://dl.google.com/go/go1.1.darwin-amd64.pkg
+sudo tar xvaf go1.11.darwin-amd64.pkg -C /usr/local/
 ```
 Add go to path (consider adding this to $HOME/.bashrc)
 
@@ -61,11 +61,11 @@ make
 ./build/bin/aquachain -rpc
 ```
 
-## Download Aquachain Monorepo
+## Downloading The Source
 
 ```
-go get -v -d github.com/aquanetwork/aquachain
-cd $(go env GOPATH)/src/github.com/aquanetwork/aquachain
+go get -v -d gitlab.com/aquachain/aquachain
+cd $(go env GOPATH)/src/gitlab.com/aquachain/aquachain
 ```
 
 If you are contributing, you will want to 'fork' the main repo on github, and add your fork like so, changing `your-name` and `patch-1` to whatever you need:
@@ -75,7 +75,9 @@ git remote add fork git@github.com:yourname/aquachain.git
 git checkout -b patch-1
 ```
 
-When done making commits, use `git push fork patch-1` and open a pull request.
+When done making commits, use `git push fork patch-1` and either open a pull request or ask to merge.
+
+During development on your branch there may be many commits on the `master` branch. You can re-synchronize by using `git pull -r origin master` or `git rebase -i` to avoid needing _Merge commits_.
 
 ## Compiling
 
@@ -98,30 +100,24 @@ make aquaminer
 Available make targets on linux
 
 ```
-all                       aquachain-linux-arm-5     aquaminer
-android                   aquachain-linux-arm-6     archive
-aquachain                 aquachain-linux-arm64     clean
-aquachain-cross           aquachain-linux-arm-7     devtools
-aquachain-darwin          aquachain-linux-mips      evm
-aquachain-darwin-386      aquachain-linux-mips64    install
-aquachain-darwin-amd64    aquachain-linux-mips64le  ios
-aquachain-linux           aquachain-linux-mipsle    race
-aquachain-linux-386       aquachain-windows         release
-aquachain-linux-amd64     aquachain-windows-386     swarm
-aquachain-linux-arm       aquachain-windows-amd64   test
-
+all         aquaminer   devtools    lint        test
+all-musl    aquastrat   docker-run  musl        test-musl
+all-static  clean       generate    race        usb
+aquachain   cross       install     static      
 ```
 
 ## Cross Compilation
 
 This is how releases are made, with Docker and xgo. Here we build only amd64 targets, Windows, Linux, OSX (darwin).
 
-`xgo -out aquachain-1.5.2 --remote https://github.com/aquanetwork/aquachain  --branch master --pkg cmd/aquachain --targets='*/amd64' github.com/aquanetwork/aquachain`
+
+```
+xgo -out aquachain-$VERS --remote https://github.com/aquanetwork/aquachain  --branch master --pkg cmd/aquachain --targets='*/amd64' github.com/aquanetwork/aquachain`
 
 Then zip:
 
 ```
-for i in aquachain-1.5.2-*; do zip $i.zip $i; done
+for i in aquachain-$VERS-*; do zip $i.zip $i; done
 ```
 
 Then hash:
