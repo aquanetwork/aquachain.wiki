@@ -100,10 +100,11 @@ make aquaminer
 Available make targets on linux
 
 ```
-all         aquaminer   devtools    lint        test
-all-musl    aquastrat   docker-run  musl        test-musl
-all-static  clean       generate    race        usb
-aquachain   cross       install     static      
+all              aquachain-nocgo  cross            install          static
+all-musl         aquaminer        devtools         lint             test
+all-static       aquastrat        docker-run       musl             test-musl
+aquachain        clean            generate         race             usb
+   
 ```
 
 ## Cross Compilation
