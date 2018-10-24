@@ -55,16 +55,17 @@ su
 pkg_add git
 pkg_add go
 exit
-go get -d -v gitlab.com/aquachain/aquachain
-cd go/src/gitlab.com/aquachain/aquachain/
+git clone https://gitlab.com/aquachain/aquachain
+cd aquachain
 make
-./build/bin/aquachain -rpc
+./build/bin/aquachain version
 ```
 
 ## Downloading The Source
 
 ```
 git clone https://gitlab.com/aquachain/aquachain
+cd aquachain
 ```
 
 If you are contributing, you will want to 'fork' the main repo on github, and add your fork like so, changing `your-name` and `patch-1` to whatever you need:
