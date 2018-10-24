@@ -2,7 +2,7 @@
 
 You will need the latest version of the Go programming language.
 
-If you already have the go1.11 installed, skip to [Downloading The Source](#downloading-the-source)
+If you already have the go1.11.1 installed, skip to [Downloading The Source](#downloading-the-source)
 
 If there is a [newer version of go](https://golang.org/dl/), use that instead.
 
@@ -28,8 +28,8 @@ go version
 ### Installing Go on Mac OS X
 
 ```
-wget https://dl.google.com/go/go1.1.darwin-amd64.pkg
-sudo tar xvaf go1.11.darwin-amd64.pkg -C /usr/local/
+wget https://dl.google.com/go/go1.11.1.darwin-amd64.pkg
+sudo tar xvaf go1.11.1.darwin-amd64.pkg -C /usr/local/
 ```
 Add go to path (consider adding this to $HOME/.bashrc)
 
@@ -64,14 +64,15 @@ make
 ## Downloading The Source
 
 ```
-go get -v -d gitlab.com/aquachain/aquachain
-cd $(go env GOPATH)/src/gitlab.com/aquachain/aquachain
+git clone https://gitlab.com/aquachain/aquachain
 ```
 
 If you are contributing, you will want to 'fork' the main repo on github, and add your fork like so, changing `your-name` and `patch-1` to whatever you need:
 
 ```
 git remote add fork git@github.com:yourname/aquachain.git
+git remote -v # check remotes
+git checkout master
 git checkout -b patch-1
 ```
 
