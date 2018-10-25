@@ -1,0 +1,1 @@
+Latest Wiki moved: https://gitlab.com/aquachain/aquachain/wikis/Basics
