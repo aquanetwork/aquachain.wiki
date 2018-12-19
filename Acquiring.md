@@ -2,11 +2,12 @@
 
 Besides [mining](https://aquacha.in/status/miners), here are some ways to acquire Aqua:
 
+  * [SafeTrade](https://safe.trade/trading/aquabtc)
   * [Bisq](https://bisq.network) decentralized Bitcoin exchange
   * Over the counter (OTC) trading in the [discord](https://discord.gg/udXYDyB) or [telegram](@AquaCrypto) chats
   * List your product/service at the [Vendors](Vendors) wiki page
 
 In the future:
-  * Centralized Exchanges
+  * More Exchanges
   * Atomic swaps with other coins that have the ability
   * POSCROW contract if somebody deploys it(see [Poscrow](Poscrow))
